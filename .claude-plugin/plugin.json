@@ -1,0 +1,11 @@
+{
+  "name": "backend-agent",
+  "version": "1.0.0",
+  "description": "Back-end agent for Claude Code: reads your front end button by button, shows a plan with costs, then builds a scalable, security-focused back end with Docker.",
+  "author": {
+    "name": "Alameh",
+    "url": "https://github.com/Alameh777"
+  },
+  "repository": "https://github.com/Alameh777/backend-agent",
+  "license": "MIT"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "backend-agent",
+  "description": "A back-end agent for Claude Code that reads your front end, shows you a plan, then builds everything behind it.",
+  "owner": {
+    "name": "Alameh"
+  },
+  "plugins": [
+    {
+      "name": "backend-agent",
+      "source": "./",
+      "description": "Back-end agent for Claude Code: reads your front end button by button, shows a plan with costs, then builds a scalable, security-focused back end with Docker."
+    }
+  ]
+}
