@@ -8,7 +8,7 @@
     {
       "name": "backend-agent",
       "source": "./",
-      "description": "Back-end agent for Claude Code: reads your front end button by button, shows a plan with costs, then builds a scalable, security-focused back end with Docker."
+      "description": "Back-end agent for Claude Code: reads your front end button by button, shows a plan with costs, then builds a scalable, security-focused back end, with optional Docker."
     }
   ]
 }

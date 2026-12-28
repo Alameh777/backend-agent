@@ -62,13 +62,13 @@ Use the backend agent to find out why the orders API is slow.
 - **Built to grow:** many copies of the app can run at once, slow work goes to background jobs, and it is load-tested on your machine.
 - **Security in 15 topics:** access control, injection, accounts, files, payments, company isolation, secrets, AI features and more.
 - **Asks before anything risky:** deleting data, spending money, going live or contacting real people.
-- **Docker included:** it extends your existing Docker files so that the whole project starts with one command.
+- **Asks about Docker first:** one quick question before the work starts. Say no, and it skips Docker completely.
 
 ## How it works
 
 1. **Analyze.** Goes through every screen and writes an inventory to `docs/backend-plan.md`.
 2. **Plan.** Shows you the plan and waits for your yes.
-3. **Build.** Database, login and roles, APIs, connected screens, outside services, jobs and Docker.
+3. **Build.** Database, login and roles, APIs, connected screens, outside services, jobs, and Docker if you use it.
 4. **Test.** Every button against the database, every role, failures, attacks and heavy use, all on a local copy.
 5. **Report.** What works, what it tried to break, what is not connected yet, and what you need to do.
 
@@ -78,7 +78,7 @@ Each agent works alone, but they are made to follow each other:
 
 | Step | Agent | Job |
 | --- | --- | --- |
-| 1 | [frontend](https://github.com/Alameh777/frontend-agent) | Designs and builds the pages, and sets up Docker for them |
+| 1 | [frontend](https://github.com/Alameh777/frontend-agent) | Designs and builds the pages |
 | 2 | **backend** (this one) | Studies the front end, shows a plan, then builds everything behind it |
 | 3 | [qa](https://github.com/Alameh777/qa-agent) | Tests the whole project, fixes the problems and writes the report |
 
@@ -86,7 +86,7 @@ Each agent works alone, but they are made to follow each other:
 
 ## Make it yours
 
-The whole agent is one readable file: [`agents/backend.md`](agents/backend.md). It expects many users, Docker on every project, and content in Arabic and English. If that does not match your work, change "Who you build for", "Scalability" and "Docker" in the file. It uses the stack that your project already has.
+The whole agent is one readable file: [`agents/backend.md`](agents/backend.md). It expects many users, and content in Arabic and English. If that does not match your work, change "Who you build for" and "Scalability" in the file. It uses the stack that your project already has.
 
 ## Good to know
 
