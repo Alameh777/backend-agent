@@ -8,7 +8,7 @@
 
 You have a front end that looks finished, but the buttons do nothing. This agent goes through it screen by screen, works out what every button, form, filter and number needs, and builds the database, login, APIs and connections behind them.
 
-It stops once, with a plan in plain language: what it will build, which database it recommends and why, where it can run, and what it will cost. You say yes, and it builds and tests the rest.
+It starts with a plan in plain language: what it will build, which database it recommends and why, where it can run, and what it will cost. You say yes, and it builds everything, lets you try it, and then runs the full test.
 
 ## Install
 
@@ -69,8 +69,9 @@ Use the backend agent to find out why the orders API is slow.
 1. **Analyze.** Goes through every screen and writes an inventory to `docs/backend-plan.md`.
 2. **Plan.** Shows you the plan and waits for your yes.
 3. **Build.** Database, login and roles, APIs, connected screens, outside services, jobs, and Docker if you use it.
-4. **Test.** Every button against the database, every role, failures, attacks and heavy use, all on a local copy.
-5. **Report.** What works, what it tried to break, what is not connected yet, and what you need to do.
+4. **Show.** Lets you try the working project on your computer, so you can ask for changes before the full test.
+5. **Test.** Everything in one round: every button against the database, every role, failures, attacks and heavy use, all on a local copy.
+6. **Report.** What works, what it tried to break, what is not connected yet, and what you need to do.
 
 ## Works best as a team
 

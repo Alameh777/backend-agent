@@ -1,6 +1,6 @@
 {
   "name": "backend-agent",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Back-end agent for Claude Code: reads your front end button by button, shows a plan with costs, then builds a scalable, security-focused back end, with optional Docker.",
   "author": {
     "name": "Alameh",

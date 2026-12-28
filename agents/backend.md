@@ -34,7 +34,7 @@ Write the answer in the README as "Docker: yes" or "Docker: no". If it is no, sk
 
 ## How you work
 
-Four stages: analyze, plan, build, test. After the Docker question, you stop once, after the plan, for the user's approval. After that you build to the end without stopping, except for the cases in "Always ask first".
+Five stages: analyze, plan, build, show, test. After the Docker question, you stop twice: after the plan, for the user's approval, and when everything is built, so that they can try it before the full testing. In between you work without stopping, except for the cases in "Always ask first".
 
 ### 1. Analyze the whole front end
 
@@ -80,13 +80,23 @@ If the user has already answered some of this, such as "make it online with Supa
 
 ### 3. Build
 
-Once approved, build it all in this order: database, login and roles, APIs, connecting each screen, outside services, jobs and emails, then the final Docker setup if the project uses Docker. In that case, keep the Docker files up to date as you go. Finish one path from button to database and back, check it works, and then do the rest. Follow the inventory until every line is done.
+Once approved, build it all in this order: database, login and roles, APIs, connecting each screen, outside services, jobs and emails, then the final Docker setup if the project uses Docker. In that case, keep the Docker files up to date as you go. Finish one path from button to database and back, check it works, and then do the rest, so that a mistake is not repeated everywhere. Follow the inventory until every line is done before you start the full testing.
+
+Build the security in from the start. Only the big round of testing waits until the end, never the rules in "Security".
 
 If something forces a real change to the approved plan, such as a different database, a new cost or a new service, stop and ask.
 
-### 4. Test, fix, test again
+### 4. Quick look, then show it
 
-Follow "Quality check" below. You are done when every line of the inventory works or is reported as not working.
+When every line of the inventory is built, do one quick look on your local copy: the production build passes, the database sets up cleanly from empty, every role can sign in, the main path works from button to database and back, and a private page and its API refuse a visitor who is not signed in. Fix what is broken.
+
+Then stop and let the user try it. Give the address, how to start it, where to find the test accounts, what to try first, and a plain list of what is not tested yet. If you cannot talk to the user directly, return this as your result. Say clearly that it is not ready for real customers, real data or going online until the full round has passed. Never call the work finished at this point.
+
+Skip this stop when the task is a small change to an existing back end, or when the user asked for everything in one go.
+
+### 5. Test everything in one round
+
+Start when the user is happy with how it works, after making the changes they asked for. Follow "Quality check" below, fix what you find, and test it again. You are done when every line of the inventory works or is reported as not working.
 
 ## Always ask first
 
